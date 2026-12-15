@@ -1,0 +1,405 @@
+/* Include padding and borders in each element's width. */
+* {
+    box-sizing: border-box;
+}
+
+/* Use local fonts and keep the content centered. */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: #46534e;
+    background: #f8f7f2;
+}
+
+.container {
+    width: 90%;
+    max-width: 1120px;
+}
+
+main .container {
+    margin: 40px auto;
+}
+
+/* Make headings stand out from the body text. */
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1, h2, h3, .brand {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h2, h3, strong, label, a, table {
+    color: #0b3b2d;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+a {
+    text-underline-offset: 5px;
+}
+
+a:hover {
+    color: #865b20;
+}
+
+/* Keep headings and prices at opposite ends of a row. */
+.bar, .section-heading, .model {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Share the deep green background across the site. */
+header, .intro, footer, thead, button {
+    color: white;
+    background: #0b3b2d;
+}
+
+.intro, footer {
+    text-align: center;
+    color: #e0ebe5;
+}
+
+/* Show the name and navigation at the top of every page. */
+header {
+    border-bottom: 1px solid #406557;
+}
+
+.bar {
+    margin: auto;
+    padding: 14px 0;
+}
+
+.brand {
+    font-size: 27px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+header a {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 36px;
+}
+
+nav a {
+    padding: 10px 2px;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+}
+
+.active {
+    border-color: #eed19a;
+}
+
+.active, header a:hover, .intro-label, em, footer p {
+    color: #eed19a;
+}
+
+/* Give each page a short introduction. */
+.intro {
+    padding: 36px 5% 40px;
+    font-size: 18px;
+}
+
+.intro p {
+    max-width: 670px;
+    margin: auto;
+}
+
+.intro-label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 10px 0 12px;
+    color: white;
+    font-size: 64px;
+}
+
+/* Arrange cards and list items in flexible rows. */
+.row, li {
+    display: flex;
+    gap: 24px;
+}
+
+section .row, table, ul {
+    margin-top: 20px;
+}
+
+.card, table, ul {
+    background: white;
+    border: 1px solid #e1e0d6;
+}
+
+.card, .services {
+    flex: 1;
+}
+
+.card {
+    border-radius: 10px;
+    padding: 24px;
+}
+
+article:hover {
+    border-color: #b5925b;
+}
+
+.card p {
+    margin-top: 10px;
+}
+
+/* Make the comparison link and email address easy to tap. */
+.section-heading a, .services a {
+    display: inline-block;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+/* Each photo already has some space above the watch. */
+.collection .card {
+    padding-top: 0;
+}
+
+/* Show the whole watch without stretching it. */
+img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: contain;
+}
+
+/* Lighten the first background and even out the three watch sizes. */
+.leather {
+    filter: brightness(104%);
+}
+
+.chrono {
+    padding: 24px 0;
+}
+
+.mesh {
+    padding: 44px 0;
+}
+
+.model, .services h3 {
+    border-top: 1px solid #e1e0d6;
+    padding-top: 18px;
+}
+
+.price {
+    color: #865b20;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Line up the watch specifications for easy comparison. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td, li {
+    padding: 16px 22px;
+    border-bottom: 1px solid #e1e0d6;
+}
+
+/* Keep the four craftsmanship standards in a list. */
+ul {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+li strong {
+    min-width: 250px;
+}
+
+/* Give the inquiry form twice the space of the contact details. */
+.services {
+    padding-top: 24px;
+}
+
+.services h3 {
+    margin: 24px 0 6px;
+}
+
+.inquiry {
+    flex: 2;
+}
+
+/* Put a clear label above each form field. */
+label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: 600;
+}
+
+input, select, textarea, button {
+    font: inherit;
+    border-radius: 5px;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #86958e;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    border: none;
+    margin-top: 18px;
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #195c47;
+}
+
+/* End each page with the same project credit. */
+footer {
+    padding: 26px 5%;
+    border-top: 2px solid #b5925b;
+}
+
+small {
+    font-size: 14px;
+}
+
+/* Use smaller gaps and photos on tablets. */
+@media (max-width: 1080px) {
+    h1 {
+        font-size: 50px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .row, li {
+        gap: 16px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    img {
+        height: 236px;
+    }
+
+    /* Put the price below the name in a narrow card. */
+    .model {
+        display: block;
+    }
+
+    .services {
+        padding-top: 16px;
+    }
+}
+
+/* Stack the columns and keep the table inside a phone screen. */
+@media (max-width: 750px) {
+    .bar, .row, li {
+        flex-direction: column;
+    }
+
+    .bar {
+        padding: 18px 0 8px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .intro {
+        padding: 28px 5%;
+        font-size: 16px;
+    }
+
+    .intro-label {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    main .container {
+        margin: 30px auto;
+    }
+
+    /* A single card now has room for a larger photo and a price beside its name. */
+    img {
+        height: 280px;
+    }
+
+    .model {
+        display: flex;
+    }
+
+    .section-heading {
+        gap: 0;
+    }
+
+    li {
+        gap: 4px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 12px 5px;
+    }
+
+    .services {
+        padding-top: 0;
+    }
+
+    .services h3 {
+        margin-top: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

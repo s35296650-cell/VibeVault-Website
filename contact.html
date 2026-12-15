@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeVault — Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- The gold underline marks the current page. -->
+    <header>
+        <div class="container bar">
+            <a class="brand" href="Home.html">VibeVault</a>
+            <nav>
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="contact.html" class="active" aria-current="page">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Introduce the types of questions we can answer. -->
+        <section class="intro">
+            <p class="intro-label">Inquiries &bull; Orders &bull; Support</p>
+            <h1>Get in <em>Touch</em></h1>
+            <p>Have a question about sizing, straps or placing an order? Contact our team directly.</p>
+        </section>
+
+        <div class="container row">
+            <!-- Show the email address, opening hours and warranty details. -->
+            <section class="services">
+                <h2>Client Services</h2>
+                <h3>Email Us</h3>
+                <a href="mailto:s3925656@gmail.com">s3925656@gmail.com</a>
+                <h3>Support Hours</h3>
+                <p>Monday to Saturday<br>10:00 AM to 7:00 PM</p>
+                <h3>Warranty Care</h3>
+                <p>Two years of international service and strap support.</p>
+            </section>
+
+            <!-- The visitor reviews and sends the inquiry in an email app. -->
+            <section class="card inquiry">
+                <h2>Watch Order Inquiry</h2>
+                <form action="mailto:s3925656@gmail.com" method="post" enctype="text/plain">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="watch">Select a watch</label>
+                    <select id="watch" name="watch">
+                        <option>Vibe Classic Leather — $85</option>
+                        <option>Vault Chrono Steel — $120</option>
+                        <option>Midnight Mesh — $95</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <p>Review and send the draft in your email app. If it doesn't open, copy our address.</p>
+                    <button type="submit">Open email app</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- The same tagline and project credit appear on every page. -->
+    <footer>
+        <p>Timeless Craftsmanship &bull; Everyday Precision</p>
+        <small>&copy; 2026 VibeVault Watches &bull; ICT Project</small>
+    </footer>
+</body>
+</html>
